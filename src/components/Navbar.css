@@ -1,0 +1,201 @@
+.navbar-wrapper {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: 0 2px 12px rgba(6, 59, 103, 0.06);
+}
+
+.navbar {
+  height: var(--nav-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  transition: opacity var(--transition-fast);
+}
+
+.navbar-logo:hover {
+  opacity: 0.92;
+}
+
+.logo-icon-box {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-md);
+  background: var(--gradient-logo);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(66, 214, 217, 0.45);
+  box-shadow: 0 4px 14px rgba(7, 91, 145, 0.25), 0 0 14px rgba(66, 214, 217, 0.22);
+}
+
+.logo-text-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo-name {
+  font-family: var(--font-heading);
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: var(--color-navy);
+  line-height: 1.15;
+}
+
+.logo-accent {
+  color: var(--color-blue);
+}
+
+.logo-tag {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-link {
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.nav-link:hover {
+  color: var(--color-navy);
+  background-color: var(--color-icy);
+}
+
+.nav-link.active {
+  color: var(--color-ocean);
+  background-color: var(--color-icy);
+}
+
+.nav-divider {
+  width: 1px;
+  height: 22px;
+  background-color: var(--color-border);
+  margin: 0 8px;
+}
+
+.nav-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: var(--radius-full);
+  background: var(--gradient-cyan-soft);
+  border: 1px solid rgba(66, 214, 217, 0.45);
+  color: var(--color-ocean);
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-right: 6px;
+}
+
+.nav-status-pill svg {
+  color: var(--color-blue);
+}
+
+/* Primary Login Button: White with Dark Blue Text */
+.btn-login {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 18px;
+  border-radius: var(--radius-md);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--color-navy);
+  background-color: var(--color-white);
+  border: 1.5px solid var(--color-blue);
+  box-shadow: var(--shadow-sm);
+  transition: background-color var(--transition-base), border-color var(--transition-base),
+    transform var(--transition-fast), box-shadow var(--transition-base);
+}
+
+.btn-login:hover,
+.btn-login.active {
+  background-color: var(--color-icy);
+  border-color: var(--color-cyan);
+  color: var(--color-navy);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md), 0 0 16px rgba(66, 214, 217, 0.25);
+}
+
+.mobile-menu-btn {
+  display: none;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  align-items: center;
+  justify-content: center;
+  color: var(--color-navy);
+  background-color: var(--color-icy);
+  border: 1px solid var(--color-border);
+}
+
+.mobile-nav-drawer {
+  display: none;
+  border-top: 1px solid var(--color-border);
+  background-color: var(--color-white);
+  padding: 14px 0 20px;
+  animation: fadeSlideUp 0.2s ease-out;
+}
+
+.mobile-nav-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mobile-nav-link {
+  text-align: left;
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.mobile-nav-link:hover,
+.mobile-nav-link.active {
+  background-color: var(--color-icy);
+  color: var(--color-ocean);
+}
+
+.mobile-login-btn {
+  margin-top: 8px;
+  width: 100%;
+}
+
+@media (max-width: 820px) {
+  .navbar-links {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .mobile-nav-drawer {
+    display: block;
+  }
+}

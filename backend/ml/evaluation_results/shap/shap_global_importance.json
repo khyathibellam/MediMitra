@@ -1,0 +1,212 @@
+{
+  "globalFeatureImportance": [
+    {
+      "feature": "Glucose",
+      "mean_abs_shap": 0.1271
+    },
+    {
+      "feature": "BMI",
+      "mean_abs_shap": 0.0717
+    },
+    {
+      "feature": "Age",
+      "mean_abs_shap": 0.0564
+    },
+    {
+      "feature": "DiabetesPedigreeFunction",
+      "mean_abs_shap": 0.0348
+    },
+    {
+      "feature": "Insulin",
+      "mean_abs_shap": 0.0311
+    },
+    {
+      "feature": "Pregnancies",
+      "mean_abs_shap": 0.0233
+    },
+    {
+      "feature": "SkinThickness",
+      "mean_abs_shap": 0.0213
+    },
+    {
+      "feature": "BloodPressure",
+      "mean_abs_shap": 0.0112
+    }
+  ],
+  "sampleIndividualExplanation": {
+    "explainerType": "SHAP ExactExplainer (Probability Scale)",
+    "modelName": "Random Forest",
+    "predictedClass": 0,
+    "predictedLabel": "Non-Diabetic Risk",
+    "predictedProbability": 0.4244,
+    "baseValue": 0.3826,
+    "basePercent": 38.26,
+    "topInfluentialFeatures": [
+      "Body Mass Index (BMI)",
+      "Age",
+      "Pregnancies"
+    ],
+    "positiveContributions": [
+      {
+        "feature": "Age",
+        "displayName": "Age",
+        "value": 34,
+        "unit": "years",
+        "shapValue": 0.0578,
+        "impactPercent": 5.78,
+        "absImpact": 0.0578,
+        "direction": "increases",
+        "description": "In the model's statistical pattern, your Age (34.0 years) was associated with a higher estimated risk score (+5.8 percentage points vs. baseline)."
+      },
+      {
+        "feature": "Pregnancies",
+        "displayName": "Pregnancies",
+        "value": 7,
+        "unit": "",
+        "shapValue": 0.0563,
+        "impactPercent": 5.63,
+        "absImpact": 0.0563,
+        "direction": "increases",
+        "description": "In the model's statistical pattern, your Pregnancies (7.0) was associated with a higher estimated risk score (+5.6 percentage points vs. baseline)."
+      },
+      {
+        "feature": "DiabetesPedigreeFunction",
+        "displayName": "Diabetes Pedigree Function",
+        "value": 0.732,
+        "unit": "",
+        "shapValue": 0.0469,
+        "impactPercent": 4.69,
+        "absImpact": 0.0469,
+        "direction": "increases",
+        "description": "In the model's statistical pattern, your Diabetes Pedigree Function (0.732) was associated with a higher estimated risk score (+4.7 percentage points vs. baseline)."
+      }
+    ],
+    "negativeContributions": [
+      {
+        "feature": "BMI",
+        "displayName": "Body Mass Index (BMI)",
+        "value": 27.4,
+        "unit": "kg/m\u00b2",
+        "shapValue": -0.0986,
+        "impactPercent": -9.86,
+        "absImpact": 0.0986,
+        "direction": "decreases",
+        "description": "In the model's statistical pattern, your Body Mass Index (BMI) (27.4 kg/m\u00b2) was associated with a lower estimated risk score (-9.9 percentage points vs. baseline)."
+      },
+      {
+        "feature": "Glucose",
+        "displayName": "Glucose Level",
+        "value": 114.0,
+        "unit": "mg/dL",
+        "shapValue": -0.0314,
+        "impactPercent": -3.14,
+        "absImpact": 0.0314,
+        "direction": "decreases",
+        "description": "In the model's statistical pattern, your Glucose Level (114.0 mg/dL) was associated with a lower estimated risk score (-3.1 percentage points vs. baseline)."
+      },
+      {
+        "feature": "SkinThickness",
+        "displayName": "Skin Thickness",
+        "value": 0.0,
+        "unit": "mm",
+        "shapValue": -0.0037,
+        "impactPercent": -0.37,
+        "absImpact": 0.0037,
+        "direction": "decreases",
+        "description": "Your Skin Thickness (0.0 mm) had minimal effect on the model's estimated risk score compared to the baseline. (Value 0 is imputed to the training median during preprocessing.)"
+      }
+    ],
+    "contributions": [
+      {
+        "feature": "BMI",
+        "displayName": "Body Mass Index (BMI)",
+        "value": 27.4,
+        "unit": "kg/m\u00b2",
+        "shapValue": -0.0986,
+        "impactPercent": -9.86,
+        "absImpact": 0.0986,
+        "direction": "decreases",
+        "description": "In the model's statistical pattern, your Body Mass Index (BMI) (27.4 kg/m\u00b2) was associated with a lower estimated risk score (-9.9 percentage points vs. baseline)."
+      },
+      {
+        "feature": "Age",
+        "displayName": "Age",
+        "value": 34,
+        "unit": "years",
+        "shapValue": 0.0578,
+        "impactPercent": 5.78,
+        "absImpact": 0.0578,
+        "direction": "increases",
+        "description": "In the model's statistical pattern, your Age (34.0 years) was associated with a higher estimated risk score (+5.8 percentage points vs. baseline)."
+      },
+      {
+        "feature": "Pregnancies",
+        "displayName": "Pregnancies",
+        "value": 7,
+        "unit": "",
+        "shapValue": 0.0563,
+        "impactPercent": 5.63,
+        "absImpact": 0.0563,
+        "direction": "increases",
+        "description": "In the model's statistical pattern, your Pregnancies (7.0) was associated with a higher estimated risk score (+5.6 percentage points vs. baseline)."
+      },
+      {
+        "feature": "DiabetesPedigreeFunction",
+        "displayName": "Diabetes Pedigree Function",
+        "value": 0.732,
+        "unit": "",
+        "shapValue": 0.0469,
+        "impactPercent": 4.69,
+        "absImpact": 0.0469,
+        "direction": "increases",
+        "description": "In the model's statistical pattern, your Diabetes Pedigree Function (0.732) was associated with a higher estimated risk score (+4.7 percentage points vs. baseline)."
+      },
+      {
+        "feature": "Glucose",
+        "displayName": "Glucose Level",
+        "value": 114.0,
+        "unit": "mg/dL",
+        "shapValue": -0.0314,
+        "impactPercent": -3.14,
+        "absImpact": 0.0314,
+        "direction": "decreases",
+        "description": "In the model's statistical pattern, your Glucose Level (114.0 mg/dL) was associated with a lower estimated risk score (-3.1 percentage points vs. baseline)."
+      },
+      {
+        "feature": "Insulin",
+        "displayName": "Insulin Level",
+        "value": 0.0,
+        "unit": "\u00b5U/mL",
+        "shapValue": 0.0172,
+        "impactPercent": 1.72,
+        "absImpact": 0.0172,
+        "direction": "increases",
+        "description": "In the model's statistical pattern, your Insulin Level (0.0 \u00b5U/mL) was associated with a higher estimated risk score (+1.7 percentage points vs. baseline). (Value 0 is imputed to the training median during preprocessing.)"
+      },
+      {
+        "feature": "SkinThickness",
+        "displayName": "Skin Thickness",
+        "value": 0.0,
+        "unit": "mm",
+        "shapValue": -0.0037,
+        "impactPercent": -0.37,
+        "absImpact": 0.0037,
+        "direction": "decreases",
+        "description": "Your Skin Thickness (0.0 mm) had minimal effect on the model's estimated risk score compared to the baseline. (Value 0 is imputed to the training median during preprocessing.)"
+      },
+      {
+        "feature": "BloodPressure",
+        "displayName": "Blood Pressure",
+        "value": 64.0,
+        "unit": "mmHg",
+        "shapValue": -0.0027,
+        "impactPercent": -0.27,
+        "absImpact": 0.0027,
+        "direction": "decreases",
+        "description": "Your Blood Pressure (64.0 mmHg) had minimal effect on the model's estimated risk score compared to the baseline."
+      }
+    ],
+    "summaryText": "Starting from a training baseline risk of 38.3%, the Random Forest model estimated 42.4% (Non-Diabetic Risk). The most influential factors for this reading were: Body Mass Index (BMI) (-9.9%), Age (+5.8%), Pregnancies (+5.6%).",
+    "disclaimer": "MediMitra is an educational risk-screening prototype, not a medical diagnosis tool. SHAP values show how each input influenced the statistical model output and do not represent medical causes."
+  }
+}

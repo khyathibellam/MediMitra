@@ -1,0 +1,366 @@
+.hero-section {
+  position: relative;
+  padding: 74px 0 86px;
+  background: var(--gradient-ocean);
+  color: var(--color-white);
+  overflow: hidden;
+}
+
+/* Subtle Ambient Healthcare Tech Glow */
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: -120px;
+  right: -80px;
+  width: 520px;
+  height: 520px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(66, 214, 217, 0.22) 0%, rgba(7, 91, 145, 0) 70%);
+  pointer-events: none;
+}
+
+.hero-section::after {
+  content: '';
+  position: absolute;
+  bottom: -140px;
+  left: -100px;
+  width: 440px;
+  height: 440px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(142, 216, 240, 0.16) 0%, rgba(6, 59, 103, 0) 70%);
+  pointer-events: none;
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.02fr 0.98fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 15px;
+  border-radius: var(--radius-full);
+  background-color: rgba(255, 255, 255, 0.12);
+  color: var(--color-sky);
+  border: 1px solid rgba(66, 214, 217, 0.45);
+  box-shadow: 0 0 18px rgba(66, 214, 217, 0.18);
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.hero-badge svg {
+  color: var(--color-cyan);
+}
+
+.hero-title {
+  font-size: clamp(2.25rem, 4.4vw, 3.3rem);
+  font-weight: 800;
+  color: var(--color-white);
+  line-height: 1.14;
+  margin-bottom: 18px;
+}
+
+.hero-subtitle {
+  font-size: 1.06rem;
+  color: var(--color-icy);
+  line-height: 1.7;
+  max-width: 540px;
+  margin-bottom: 30px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+.btn-lg {
+  padding: 13px 25px;
+  font-size: 0.96rem;
+}
+
+.hero-trust-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 24px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(142, 216, 240, 0.28);
+}
+
+.trust-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.87rem;
+  font-weight: 500;
+  color: var(--color-white);
+}
+
+.trust-icon {
+  color: var(--color-cyan);
+  flex-shrink: 0;
+}
+
+/* Right Clinical Dashboard Illustration (White Card with Cyan Glow) */
+.hero-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.clinical-panel {
+  width: 100%;
+  max-width: 510px;
+  background-color: var(--color-white);
+  border: 1px solid rgba(142, 216, 240, 0.65);
+  border-radius: var(--radius-xl);
+  padding: 22px;
+  box-shadow: 0 22px 50px rgba(6, 59, 103, 0.35), 0 0 28px rgba(66, 214, 217, 0.22);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.clinical-panel:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 28px 56px rgba(6, 59, 103, 0.4), 0 0 34px rgba(66, 214, 217, 0.32);
+}
+
+.clinical-panel-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.panel-bar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.doctor-badge {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-md);
+  background: var(--gradient-cyan-soft);
+  color: var(--color-ocean);
+  border: 1px solid var(--color-border-cyan);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.panel-bar-kicker {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--color-blue);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.panel-bar-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.panel-status-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-icy);
+  border: 1px solid var(--color-border);
+  color: var(--color-ocean);
+  font-size: 0.74rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.panel-status-tag svg {
+  color: var(--color-cyan);
+}
+
+.clinical-vitals-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.clinical-vital-tile {
+  padding: 12px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-muted);
+  border: 1px solid var(--color-border);
+}
+
+.tile-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin-bottom: 6px;
+}
+
+.tile-icon.primary {
+  color: var(--color-blue);
+}
+
+.tile-icon.teal {
+  color: var(--color-cyan);
+}
+
+.tile-value {
+  display: block;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-navy);
+  margin-bottom: 2px;
+}
+
+.tile-sub {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+}
+
+.clinical-waveform-card {
+  padding: 14px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-muted);
+  border: 1px solid var(--color-border);
+  margin-bottom: 14px;
+}
+
+.waveform-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.waveform-title {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.waveform-meta {
+  display: block;
+  font-size: 0.73rem;
+  color: var(--color-text-muted);
+}
+
+.waveform-legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.73rem;
+  font-weight: 700;
+  color: var(--color-ocean);
+  white-space: nowrap;
+}
+
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-cyan);
+  box-shadow: 0 0 8px rgba(66, 214, 217, 0.7);
+}
+
+.waveform-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.clinical-report-bar {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background: var(--gradient-cyan-soft);
+  border: 1px solid var(--color-border-cyan);
+}
+
+.report-bar-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-white);
+  color: var(--color-blue);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.report-bar-text {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--color-navy);
+}
+
+.report-bar-text span {
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 960px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero-subtitle {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-trust-strip {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero-section {
+    padding: 48px 0 60px;
+  }
+
+  .clinical-vitals-row {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-lg {
+    width: 100%;
+  }
+}

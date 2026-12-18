@@ -1,0 +1,105 @@
+.features-section {
+  background-color: var(--color-white);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  padding: 28px 26px;
+  border-radius: var(--radius-lg);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-base), box-shadow var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md), 0 0 22px rgba(66, 214, 217, 0.16);
+  border-color: var(--color-cyan);
+}
+
+.feature-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.feature-icon-box {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  background: var(--gradient-cyan-soft);
+  color: var(--color-ocean);
+  border: 1px solid var(--color-border-cyan);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition-base), color var(--transition-base),
+    box-shadow var(--transition-base);
+}
+
+.feature-card:hover .feature-icon-box {
+  background: var(--gradient-ocean);
+  color: var(--color-cyan);
+  border-color: var(--color-blue);
+  box-shadow: var(--glow-cyan);
+}
+
+.feature-category {
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-icy);
+  color: var(--color-ocean);
+  border: 1px solid var(--color-border);
+}
+
+.feature-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-navy);
+  margin-bottom: 10px;
+}
+
+.feature-description {
+  font-size: 0.94rem;
+  color: var(--color-text-secondary);
+  line-height: 1.65;
+  flex-grow: 1;
+  margin-bottom: 22px;
+}
+
+.feature-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-blue);
+  align-self: flex-start;
+  transition: color var(--transition-fast), gap var(--transition-fast);
+}
+
+.feature-link-btn:hover {
+  color: var(--color-navy);
+  gap: 9px;
+}
+
+@media (max-width: 960px) {
+  .features-grid {
+    grid-template-columns: 1fr;
+    max-width: 560px;
+    margin: 0 auto;
+  }
+}

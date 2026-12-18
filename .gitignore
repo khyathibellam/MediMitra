@@ -1,0 +1,54 @@
+# Dependencies & Frontend Build Artifacts
+node_modules/
+dist/
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+backend/venv/
+
+# Recursive Python Cache & Coverage Artifacts
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Environment Variables, Secrets & Keys
+.env
+.env.*
+backend/.env
+backend/.env.*
+*.pem
+*.key
+!.env.example
+!backend/.env.example
+!**/.env.example
+
+# SQLite Databases & Journal / Lock Files
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.db-journal
+backend/database/*.db
+
+# Logs & Temporary Files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tmp
+*.bak
+*.swp
+
+# IDE & OS Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

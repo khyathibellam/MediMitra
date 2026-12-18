@@ -1,0 +1,17 @@
+{
+  "model_name": "Random Forest",
+  "test_samples": 154,
+  "metrics": {
+    "accuracy": 0.7338,
+    "precision": 0.6,
+    "recall": 0.7222,
+    "f1_score": 0.6555,
+    "roc_auc": 0.8228,
+    "specificity": 0.74,
+    "clinical_score": 0.7101,
+    "tp": 39,
+    "tn": 74,
+    "fp": 26,
+    "fn": 15
+  }
+}
